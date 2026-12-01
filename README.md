@@ -24,11 +24,3 @@ A **Janela de Johari** é uma ferramenta conceitual criada pelos psicólogos Jos
 * **Ponto Cego:** Indica percepções positivas externas (como disciplina e capacidade de decisão) que podem ser ainda mais exploradas com consciência própria.
 * **Área Oculta:** Reúne traços de cautela, praticidade e persistência que fazem parte da identidade pessoal, mas nem sempre ficam evidentes no primeiro contato.
 * **Área Desconhecida:** Aponta para o perfil observador como uma habilidade latente ou em contínuo desenvolvimento.
-
----
-
-## Como utilizar este arquivo
-1. Copie todo o código acima.
-2. Abra o **Bloco de Notas** no seu computador.
-3. Cole o conteúdo e vá em **Arquivo > Salvar como...**
-4. Digite o nome exato `README.md`, mude o campo "Tipo" para **Todos os arquivos (*.*)** e salve.
