@@ -1,5 +1,7 @@
 # Janela de Johari — Marcos Antonio Michalski Caselato
 
+![Janela de Johari](https://github.com/Marcoscaselato/Janela-de-Johari/blob/main/C%C3%B3pia%20de%20Janela%20de%20Johari.png?raw=true)
+
 **Data:** 12/11
 
 ## Sobre o Projeto
@@ -20,7 +22,7 @@ A **Janela de Johari** é uma ferramenta conceitual criada pelos psicólogos Jos
 
 ## Análise dos Resultados
 
-* **Área Aberta:** Representa o ponto forte da interação social, destacando características voltadas à empatia, colaboração e transparência no convívio diário.
-* **Ponto Cego:** Indica percepções positivas externas (como disciplina e capacidade de decisão) que podem ser ainda mais exploradas com consciência própria.
-* **Área Oculta:** Reúne traços de cautela, praticidade e persistência que fazem parte da identidade pessoal, mas nem sempre ficam evidentes no primeiro contato.
-* **Área Desconhecida:** Aponta para o perfil observador como uma habilidade latente ou em contínuo desenvolvimento.
+- **Área Aberta:** Representa o ponto forte da interação social, destacando características voltadas à empatia, colaboração e transparência no convívio diário.
+- **Ponto Cego:** Indica percepções positivas externas (como disciplina e capacidade de decisão) que podem ser ainda mais exploradas com consciência própria.
+- **Área Oculta:** Reúne traços de cautela, praticidade e persistência que fazem parte da identidade pessoal, mas nem sempre ficam evidentes no primeiro contato.
+- **Área Desconhecida:** Aponta para o perfil observador como uma habilidade latente ou em contínuo desenvolvimento.
